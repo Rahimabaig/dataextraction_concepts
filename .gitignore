@@ -1,0 +1,5 @@
+pipeline.conf
+
+env/
+__pycache__/
+*.pyc
